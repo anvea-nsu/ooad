@@ -1,0 +1,3 @@
+[submodule "remembo"]
+	path = remembo
+	url = https://gitlab.ccfit.nsu.ru/ooad.2025/23208/remembo.git
