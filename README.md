@@ -1,2 +1,1 @@
-# Object-Oriented Analysis and Design
-> Made by Andrew Veretennikov (anveretal)
+# Объектно-ориентированный анализ и дизайн
